@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Lê Công Thành (Thanh Le) 👋
 
-<!--
-**Tthanhle2001/Tthanhle2001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack Web Developer** based in Ho Chi Minh City, Vietnam, building and maintaining production web platforms at **BSP Software Services**. I focus on **Python/Django backends, relational databases, web performance**, and am expanding into **Applied AI engineering**.
 
-Here are some ideas to get you started:
+> *Note: All commercial work listed below is hosted in private company repositories under NDA. Public repositories on this profile are dedicated to personal engineering projects and technical demos.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Selected Production Experience (BSP Software Services)
+
+| Platform / Domain | Role | Technical Scope |
+| :--- | :--- | :--- |
+| **[AI Nhà Nông](https://ainhanong.vn)** | Full-stack Developer | End-to-end feature development across Django backend, database modeling, frontend UI, and technical SEO. |
+| **[Bộ Đề Thi](https://bodethi.vn) & [Bộ Đề Thi Các Năm](https://bodethicacnam.vn)** | Full-stack Developer | Full-cycle development and maintenance of online exam/learning workflows, data structure, and page performance. |
+| **[Việc Gần Nhà](https://viecgannha.vn)** | Full-stack Contributor | Cross-functional development across core backend logic and frontend modules of the recruitment platform. |
+| **Japanese Language Student Management System** *(Private Client)* | Full-stack Contributor | Built and maintained core modules including student/candidate management, authentication, revenue tracking, and in-app chat. |
+| **Environmental Service Portal (e.grac.vn)** *(Client Project)* | Feature Contributor | Implemented revenue calculation logic and supporting backend workflows. |
+
+---
+
+### Core Tech Stack
+
+- **Backend:** Python, Django, Django REST Framework, FastAPI, REST APIs
+- **Frontend:** HTML5, CSS3, Tailwind CSS, JavaScript
+- **Database & Infrastructure:** MySQL, PostgreSQL, Linux, Docker, Git (GitLab / GitHub)
+- **Currently Focusing On:** Applied AI integration (LLM APIs, RAG with `pgvector`, reliability & automated testing)
+
+---
+
+### Connect
+
+- **Location:** Ho Chi Minh City, Vietnam
+- **LinkedIn:** [linkedin.com/in/your-linkedin](https://linkedin.com/in/your-linkedin)
+- **Email:** your.email@example.com
