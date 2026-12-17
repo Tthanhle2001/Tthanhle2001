@@ -30,5 +30,5 @@
 ### Connect
 
 - **Location:** Ho Chi Minh City, Vietnam
-- **LinkedIn:** [linkedin.com/in/your-linkedin](https://linkedin.com/in/your-linkedin)
-- **Email:** your.email@example.com
+- **LinkedIn:** [linkedin.com/in/tthanhle2001](https://www.linkedin.com/in/tthanhle2001)
+- **Email:** [thanhle230290@gmail.com](mailto:thanhle230290@gmail.com)
