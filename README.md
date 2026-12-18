@@ -1,6 +1,6 @@
 # Hi, I'm Lê Công Thành (Thanh Le)
 
-**Full-stack Web Developer** at **BSP Software Services** (`2023 – Present`, Intern → Full-time) · Ho Chi Minh City, Vietnam\
+**Full-stack Web Developer** at **BSP Software Services** (`2023 – Present`, Intern → Full-time) · Ho Chi Minh City, Vietnam  
 B.S. in Information Technology — **Software Engineering**, Saigon University (`2019 – 2025`) · English **B1 Certified**
 
 🌐 **Portfolio & Printable Resume:** [tthanhle2001.github.io](https://tthanhle2001.github.io/) · 💼 [LinkedIn](https://www.linkedin.com/in/tthanhle2001) · ✉️ thanhle230290@gmail.com
@@ -19,13 +19,13 @@ B.S. in Information Technology — **Software Engineering**, Saigon University (
 
 ## Core Tech Stack
 
-* **Primary Stack (Daily Production):** Python · Django 5.2 · Django REST Framework · MySQL 8.0 · Redis · HTML5 / CSS3 / Tailwind CSS · JavaScript
-* **Production Systems:** Uvicorn ASGI / WebSockets · Django Channels · Spring Framework · AES-256-GCM / Fernet PII · CSP & Rate Limiting · Core Web Vitals & Technical/Agentic SEO · `pytest` · Linux · Docker · Git
-* **Active Focus (Applied AI Track):** FastAPI · PostgreSQL + `pgvector` · LLM APIs & Tool Calling · RAG Pipelines · Automated Evals
+- **Primary Stack (Daily Production):** Python · Django 5.2 · Django REST Framework · MySQL 8.0 · Redis · HTML5 / CSS3 / Tailwind CSS · JavaScript
+- **Production Systems:** Uvicorn ASGI / WebSockets · Django Channels · Spring Framework · AES-256-GCM / Fernet PII · CSP & Rate Limiting · Core Web Vitals & Technical/Agentic SEO · `pytest` · Linux · Docker · Git
+- **Active Focus (Applied AI Track):** FastAPI · PostgreSQL + `pgvector` · LLM APIs & Tool Calling · RAG Pipelines · Automated Evals
 
 ## Connect
 
-* **Portfolio:** <https://tthanhle2001.github.io/>
-* **LinkedIn:** <https://www.linkedin.com/in/tthanhle2001>
-* **Email:** thanhle230290@gmail.com
-* **Location:** Ho Chi Minh City, Vietnam
+- **Portfolio:** [https://tthanhle2001.github.io/](https://tthanhle2001.github.io/)
+- **LinkedIn:** [https://www.linkedin.com/in/tthanhle2001](https://www.linkedin.com/in/tthanhle2001)
+- **Email:** thanhle230290@gmail.com
+- **Location:** Ho Chi Minh City, Vietnam
